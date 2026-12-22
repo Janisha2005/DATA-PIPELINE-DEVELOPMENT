@@ -1,54 +1,32 @@
-**NAME:** JANISHA.S
+# Data Pipeline Development: Credit Data Preprocessing
 
-**COMPANY:**  CODTECH IT SOLUTIONS
+A data-preparation task demonstrating a reusable Scikit-learn preprocessing workflow on German credit data.
 
-**ID:** CT08DS643
+## Objective
 
-**Domain:** Data Science
+Prepare numerical and categorical data consistently so that it can be used for downstream analysis or machine learning.
 
-**Duration:** 12th December 2024 To 12th January 2024
+## Pipeline
 
-**Mentor:** Neela Santhosh Kumar
+- Numerical columns: median imputation followed by standardisation.
+- Categorical columns: most-frequent imputation followed by one-hot encoding.
+- ColumnTransformer: applies the appropriate transformations to each column group.
+- Output: converts the transformed result into a tabular representation and exports the processed data as CSV.
 
-## Overview of the project
-### Project: DATA PIPELINE DEVELOPMENT
-### Objective:
-**The objective of a data pipeline development project is to design, build, and implement a system that efficiently extracts, transforms, and loads (ETL) data from various sources into a unified destination, enabling seamless data access, analysis, and decision-making.** 
+## Tools
 
-### Key Activities: 
-**Numerical Features:** 
+Python, Pandas, Scikit-learn, Jupyter Notebook.
 
-Missing values are filled with the median using SimpleImputer.
+## Files
 
-Features are normalized using StandardScaler.
+- [Task 1.ipynb](./Task%201.ipynb) — preprocessing workflow.
+- [german_credit_data.csv](./german_credit_data.csv) — input dataset.
 
+## Internship Context
 
-**Categorical Features:**
+CODTECH IT Solutions · Data Science Internship  
+Duration recorded in the internship materials: 12 December 2024 – 12 January 2025.
 
-Missing values are filled with the most frequent category.
+## Author
 
-Variables are one-hot encoded to create binary columns for each category.
-
-
-**ColumnTransformer:**
-
-Combines the preprocessing for numerical and categorical features into one pipeline.
-
-
-**Integration:**
-
-Converts the Scikit-learn output back into a Pandas DataFrame for compatibility.
-
-Includes original column names for better interpretability.
-
-
-**Export:**
-
-Saves the cleaned dataset as a CSV file for further analysis or modeling.
-
-### Technologies Used:
-**Python:** Programming language
-
-**Pandas:** Used for data manipulation
-
-**sklearn:** Used for SimpleImputer, StandardScaler, OneHotEncoder, ColumnTransformer and Pipeline
+Janisha S · [GitHub](https://github.com/Janisha2005) · [LinkedIn](https://www.linkedin.com/in/s-janisha)
